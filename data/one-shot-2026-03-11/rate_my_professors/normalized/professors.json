@@ -1,0 +1,32 @@
+﻿[
+    {
+        "source":  "ratemyprofessors",
+        "ingested_at_utc":  "2026-03-11T06:45:54.6286859Z",
+        "profile_url":  "https://www.ratemyprofessors.com/professor/2618238",
+        "method":  "html_links"
+    },
+    {
+        "source":  "ratemyprofessors",
+        "ingested_at_utc":  "2026-03-11T06:45:54.6890541Z",
+        "profile_url":  "https://www.ratemyprofessors.com/professor/2290031",
+        "method":  "html_links"
+    },
+    {
+        "source":  "ratemyprofessors",
+        "ingested_at_utc":  "2026-03-11T06:45:54.6890541Z",
+        "profile_url":  "https://www.ratemyprofessors.com/professor/2887564",
+        "method":  "html_links"
+    },
+    {
+        "source":  "ratemyprofessors",
+        "ingested_at_utc":  "2026-03-11T06:45:54.6890541Z",
+        "profile_url":  "https://www.ratemyprofessors.com/professor/2868670",
+        "method":  "html_links"
+    },
+    {
+        "source":  "ratemyprofessors",
+        "ingested_at_utc":  "2026-03-11T06:45:54.6890541Z",
+        "profile_url":  "https://www.ratemyprofessors.com/professor/2248553",
+        "method":  "html_links"
+    }
+]

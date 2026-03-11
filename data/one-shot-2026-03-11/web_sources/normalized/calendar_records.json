@@ -1,0 +1,446 @@
+﻿[
+    {
+        "source":  "ut_calendar",
+        "date_text":  "July 29",
+        "event_text":  "Tuition bills for the fall semester distributed to students electronically",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 14",
+        "event_text":  "Tuition payment deadline is 5:00 p.m. CST for undergraduate students who registered for the fall semester by Friday, July 18",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 15",
+        "event_text":  "Orientation for new international students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 20",
+        "event_text":  "Fall registration for new undergraduate and all graduate students who have not yet registered (check your registration information sheet for access times)",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 22",
+        "event_text":  "Last day a graduate student may register in absentia",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 22 - 24",
+        "event_text":  "Fall registration for all students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 22",
+        "event_text":  "University residence halls open",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 25",
+        "event_text":  "First day of classes",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 25 - 28",
+        "event_text":  "Fall registration for graduate and law students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 25 - September 2",
+        "event_text":  "Fall registration for undergraduate students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 28",
+        "event_text":  "4th class day",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "September 1",
+        "event_text":  "Labor Day holiday; no classes held",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "September 2",
+        "event_text":  "6th class day",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "September 10",
+        "event_text":  "12th class day",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "October 16",
+        "event_text":  "Payment for remaining tuition balances due by 11:59 p.m. CST",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "October 27",
+        "event_text":  "Last day to apply for an undergraduate degree",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "November 3 - 14",
+        "event_text":  "Spring 2026 registration",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "November 14",
+        "event_text":  "Last day to apply for a graduate degree",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "November 18",
+        "event_text":  "Spring 2026 tuition bills distributed to students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "November 19",
+        "event_text":  "Last day an undergraduate student may: Q-drop a class; withdraw; change a class to pass/fail",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "November 21",
+        "event_text":  "Last day a doctoral candidate may hold a dissertation defense for the Fall 2025 semester",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "November 24",
+        "event_text":  "Last day a graduate student may change registration in a class to or from credit/no credit basis",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "November 24 - 29",
+        "event_text":  "Fall break / Thanksgiving; no classes held",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "December 5",
+        "event_text":  "Last day to submit masterâ€™s report, recital, thesis, doctoral dissertation, or treatise to the graduate dean",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "December 8",
+        "event_text":  "Last class day",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "December 9 - 10",
+        "event_text":  "Study days",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "December 11 - 13 \u0026 15",
+        "event_text":  "Final exams",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "December 15 - 19",
+        "event_text":  "Spring 2026 registration for continuing and readmitted students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "December 16",
+        "event_text":  "University residence halls close",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "December 20",
+        "event_text":  "Official graduation date (No public exercises)",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "December 16, 2025- January 10, 2026",
+        "event_text":  "Winter Term (optional; may be used for courses such as study abroad, etc.)",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 6",
+        "event_text":  "Tuition payment deadline is 5:00 p.m. CST for undergraduate students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 8",
+        "event_text":  "Spring 2026 registration for new undergraduate and all graduate students who have not yet registered (check your registration information sheet for access times)",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 8 - 11",
+        "event_text":  "Spring 2026 registration for all students (check your registration information sheet for access times)",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 9",
+        "event_text":  "University residence halls open",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 12",
+        "event_text":  "First day of classes",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 12 - 15",
+        "event_text":  "Spring 2026 registration for graduate and law students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 12 - 20",
+        "event_text":  "Spring 2026 registration for undergraduate students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 15",
+        "event_text":  "4th class day",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 19",
+        "event_text":  "Martin Luther King, Jr. Day; no classes held",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 20",
+        "event_text":  "6th class day",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "January 28",
+        "event_text":  "12th class day",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "March 17",
+        "event_text":  "Payment for remaining tuition balances due by 11:59 p.m. CST",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "March 16 - 21",
+        "event_text":  "Spring Break",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "March 24",
+        "event_text":  "Last day to apply for an undergraduate degree",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "April 6 - 17",
+        "event_text":  "Summer 2026 and Fall 2026 registration for continuing and readmitted students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "April 10",
+        "event_text":  "Last day to apply for a graduate degree",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "April 13",
+        "event_text":  "Last day a graduate student may change registration in a class to or from credit/no credit basis",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "April 15",
+        "event_text":  "Last day an undergraduate student may: Q-drop a class; withdraw; change a class to pass/fail",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "April 24",
+        "event_text":  "Last day to submit a master\u0027s report, recital, thesis, doctoral dissertation, or treatise to the graduate dean",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "April 27",
+        "event_text":  "Last class day",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "April 28 \u0026 29",
+        "event_text":  "Study days",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "April 30, May 1 - 2 \u0026 4",
+        "event_text":  "Final exams",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "May 5",
+        "event_text":  "Summer 2026 tuition bills distributed to students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "May 9",
+        "event_text":  "University Commencement (official graduation date)",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "May 5 - June 3",
+        "event_text":  "May Term (optional; may be used for courses such as study abroad, etc.)",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "May 25",
+        "event_text":  "Memorial Day; no classes held",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "May 20",
+        "event_text":  "Tuition payment deadline is 5:00 p.m. CST for undergraduate students",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "June 4",
+        "event_text":  "First day of classes for First Term, Nine-week Term, and Summer Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "June 9",
+        "event_text":  "Last day to drop a class without permission for First Term, Nine-week Term, and Summer Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "June 19",
+        "event_text":  "Juneteenth holiday; no classes held",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "June 25",
+        "event_text":  "Last day to change a class to pass/fail for First Term, Nine-week Term, and Summer Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "July 9",
+        "event_text":  "Last class day for First Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "July 10 - 11",
+        "event_text":  "Final exams for First Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "July 13",
+        "event_text":  "First day of classes for Second Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "July 16",
+        "event_text":  "Last day to drop a class without permission for Second Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "July 17",
+        "event_text":  "Last day to apply for undergraduate or law degree",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "July 28",
+        "event_text":  "Last class day for Nine-week Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "July 29 - 30",
+        "event_text":  "Final exams for Nine-week Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "July 30",
+        "event_text":  "Last day to change a class to pass/fail for Second Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "July 31",
+        "event_text":  "Last day to apply for a graduate degree",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 14",
+        "event_text":  "Last class day for Second Term and Summer Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 15 \u0026 17",
+        "event_text":  "Final exams for Second Term and Summer Term",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    },
+    {
+        "source":  "ut_calendar",
+        "date_text":  "August 17",
+        "event_text":  "Official graduation date (no public exercises)",
+        "source_url":  "https://registrar.utexas.edu/calendars/25-26"
+    }
+]
